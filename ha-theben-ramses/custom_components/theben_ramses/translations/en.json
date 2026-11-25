@@ -1,0 +1,43 @@
+{
+  "title": "Theben RAMSES 812",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select your Theben RAMSES 812",
+        "description": "Choose a discovered thermostat below, or enter the MAC address manually if your device is not showing up. Make sure the thermostat is powered on and in range.",
+        "data": {
+          "address": "Discovered Device",
+          "manual_address": "Or enter MAC address manually (e.g. AA:BB:CC:DD:EE:FF)"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Theben RAMSES 812",
+        "description": "Do you want to set up {name} ({address})?"
+      },
+      "encryption_key": {
+        "title": "AES Encryption Key (fallback)",
+        "description": "Couldn't automatically work out an encryption key for this device. If you have the AES key some other way, enter it here as 32 hex characters. Leave blank to finish setup anyway \u2014 you can add the key later by reconfiguring this integration.",
+        "data": {
+          "encryption_key": "AES Key (32 hex characters, optional)"
+        }
+      },
+      "connect": {
+        "title": "Connecting...",
+        "description": "No PIN needed \u2014 the thermostat advertises its own serial number and hands back its own current PIN automatically once connected, the same way the official Theben app does it. If this keeps failing, press Submit to retry, or you'll be offered a manual key entry screen instead.",
+        "data": {}
+      }
+    },
+    "error": {
+      "invalid_key_hex": "Encryption key must be valid hexadecimal.",
+      "invalid_key_length": "Encryption key must be exactly 32 hex characters (16 bytes).",
+      "invalid_address": "Invalid MAC address. Format should be XX:XX:XX:XX:XX:XX",
+      "no_selection": "Please select a device or enter a MAC address.",
+      "no_devices_found": "No Theben RAMSES devices found. Make sure the thermostat is in range and advertising.",
+      "scan_error": "Error scanning for Bluetooth devices. Check that Bluetooth is enabled.",
+      "cannot_connect": "Couldn't connect to the thermostat. Make sure it's powered on and in range, then try again."
+    },
+    "abort": {
+      "already_configured": "Device is already configured."
+    }
+  }
+}
